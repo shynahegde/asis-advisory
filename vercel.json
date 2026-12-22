@@ -1,13 +1,55 @@
 {
   "version": 2,
   "builds": [
-    { "src": "index.html", "use": "@vercel/static" },
-    { "src": "robots.txt", "use": "@vercel/static" },
-    { "src": "sitemap.xml", "use": "@vercel/static" }
+    {
+      "src": "index.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "data-center-construction.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "nonprofits.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "hero-photo.jpg",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "robots.txt",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "sitemap.xml",
+      "use": "@vercel/static"
+    }
   ],
   "routes": [
-    { "src": "/robots.txt", "dest": "/robots.txt" },
-    { "src": "/sitemap.xml", "dest": "/sitemap.xml" },
-    { "src": "/(.*)", "dest": "/index.html" }
+    {
+      "src": "/robots.txt",
+      "dest": "/robots.txt"
+    },
+    {
+      "src": "/sitemap.xml",
+      "dest": "/sitemap.xml"
+    },
+    {
+      "src": "/nonprofits(?:\\.html)?",
+      "dest": "/nonprofits.html"
+    },
+    {
+      "src": "/hero-photo.jpg",
+      "dest": "/hero-photo.jpg"
+    },
+    {
+      "src": "/data-center-construction(?:\\.html)?",
+      "dest": "/data-center-construction.html"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
   ]
 }

@@ -402,6 +402,14 @@ footer{background:var(--navy);padding:44px 64px;display:flex;align-items:center;
   .focus-g,.uc-g,.trade-g,.wk{grid-template-columns:1fr}
   .np-s .cg{gap:40px}
 }
+.gf-head{max-width:760px;margin-bottom:32px}
+.gf-head p{margin-bottom:0}
+.gf-wrap{max-width:860px;margin:0 auto;background:var(--canvas);border:1px solid #E0E4EE;border-radius:8px;box-shadow:0 2px 30px rgba(12,26,50,.07);overflow:hidden}
+.gf-frame{display:block;width:100%;height:1250px;border:0;background:transparent}
+.gf-alt{font-size:13px;color:var(--slate);text-align:center;padding:14px 16px 18px;border-top:1px solid #E0E4EE}
+.gf-alt a{color:var(--ember);font-weight:600;text-decoration:none}
+.gf-alt a:hover{text-decoration:underline}
+@media(max-width:640px){.gf-frame{height:1700px}}
 </style>
 </head>
 <body>
@@ -519,76 +527,14 @@ footer{background:var(--navy);padding:44px 64px;display:flex;align-items:center;
 <!-- INTAKE -->
 <section class="np-s cnt-s" id="intake" style="background:var(--white)">
   <div class="si">
-    <div class="cg">
-      <div class="ci">
-        <div class="se">Intake Form</div>
-        <h3>Tell us about your organization. It takes about 2 minutes.</h3>
-        <p>Share your biggest bottleneck and we'll reply within a few business days on whether a sprint is a good fit. Please don't include donor or beneficiary personal information in the form.</p>
-        <div class="cdet">
-          <a href="mailto:asisadvisory@asisadvisory.com?subject=Nonprofit%20AI%20Sprint" class="citem"><div class="cico">✉</div>asisadvisory@asisadvisory.com</a>
-          <a href="https://linkedin.com/company/asis-advisory" class="citem" target="_blank" rel="noopener"><div class="cico" style="background:#0077B5">in</div>linkedin.com/company/asis-advisory</a>
-        </div>
-        <p class="smallprint" style="color:var(--slate)">Prefer email? Write to us with your organization name and the workflow you'd like help with, and The Asis Advisory team will follow up.</p>
-      </div>
-      <div>
-        <form class="cf" id="npForm" novalidate>
-          <div class="cft">Nonprofit AI Sprint intake</div>
-          <div class="fg">
-            <div class="ff full"><label for="org">Organization name <span class="req">*</span></label><input type="text" id="org" name="organization" placeholder="Your nonprofit" required></div>
-            <div class="ff"><label for="mission">Mission focus <span class="req">*</span></label>
-              <select id="mission" name="mission_focus" required>
-                <option value="">Select a focus</option>
-                <option>Kids &amp; youth</option>
-                <option>Autoimmune / health research</option>
-                <option>Community impact</option>
-                <option>Education</option>
-                <option>Arts &amp; culture</option>
-                <option>Other mission-driven</option>
-              </select></div>
-            <div class="ff"><label for="size">Approx. team size</label>
-              <select id="size" name="team_size">
-                <option value="">Select size</option>
-                <option>1–10 staff</option>
-                <option>11–50 staff</option>
-                <option>51–200 staff</option>
-                <option>200+ staff</option>
-              </select></div>
-            <div class="ff"><label for="name">Your name <span class="req">*</span></label><input type="text" id="name" name="contact_name" placeholder="First Last" required></div>
-            <div class="ff"><label for="role">Your role</label><input type="text" id="role" name="role" placeholder="COO, VP Development, CIO..."></div>
-            <div class="ff full"><label for="email">Work email <span class="req">*</span></label><input type="email" id="email" name="email" placeholder="you@organization.org" required></div>
-            <div class="ff full"><span class="legend">Top bottleneck to tackle <span class="req">*</span></span>
-              <div class="ro" role="radiogroup" aria-label="Top bottleneck to tackle">
-                <label><input type="radio" name="bottleneck" value="Grant writing & reporting"> Grant writing &amp; reporting</label>
-                <label><input type="radio" name="bottleneck" value="Major-donor prep"> Major-donor prep</label>
-                <label><input type="radio" name="bottleneck" value="Safe AI governance & policy"> Safe AI governance &amp; policy</label>
-                <label><input type="radio" name="bottleneck" value="Knowledge / intake triage"> Knowledge / intake triage</label>
-                <label><input type="radio" name="bottleneck" value="Other"> Other</label>
-              </div></div>
-            <div class="ff full"><label for="tools">Core tools your team uses today</label><input type="text" id="tools" name="tools" placeholder="e.g., Google Workspace, Microsoft 365, Salesforce, Blackbaud"></div>
-            <div class="ff full"><span class="legend">Do you have one point person who can commit ~2 hours/week for 3 weeks?</span>
-              <div class="ro" role="radiogroup" aria-label="Point person available">
-                <label><input type="radio" name="point_person" value="Yes"> Yes</label>
-                <label><input type="radio" name="point_person" value="Not yet"> Not yet</label>
-              </div></div>
-            <div class="ff full"><span class="legend">If the sprint goes well, are you open to a case study?</span>
-              <div class="ro" role="radiogroup" aria-label="Case study preference">
-                <label><input type="radio" name="case_study" value="Named case study"> Named case study</label>
-                <label><input type="radio" name="case_study" value="Anonymized case study"> Anonymized case study</label>
-                <label><input type="radio" name="case_study" value="Let's discuss"> Let's discuss</label>
-              </div></div>
-            <div class="ff full"><label for="note">Anything you'd love to accomplish? (optional)</label><textarea id="note" name="note" rows="4" placeholder="A sentence or two about the outcome you'd like."></textarea></div>
-            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-          </div>
-          <button type="submit" class="fsbtn">Send Intake →</button>
-          <p class="ferr" id="npErr" role="alert"></p>
-          <p class="fsnote">Takes about 2 minutes. Submitting opens a pre-filled email to The Asis Advisory team; press send in your email app.</p>
-        </form>
-        <div class="fssuc" id="npSuc">
-          <div class="ck">✓</div>
-          <h3>Thank you. Your intake is ready to send.</h3>
-          <p>Your email app should have opened with your answers filled in. Press send there to deliver it to <strong>The Asis Advisory team</strong>.<br><br>If nothing opened, email <a href="mailto:asisadvisory@asisadvisory.com?subject=Nonprofit%20AI%20Sprint">asisadvisory@asisadvisory.com</a> and we'll follow up within a few business days.</p>
-        </div>
-      </div>
+    <div class="ci gf-head">
+      <div class="se">Intake Form</div>
+      <h3>Tell us about your organization. It takes about 2 minutes.</h3>
+      <p>Share your biggest bottleneck and we'll reply within a few business days on whether a sprint is a good fit. Please don't include donor or beneficiary personal information in the form.</p>
+    </div>
+    <div class="gf-wrap">
+      <iframe class="gf-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSe8uepNLFtFNMGfzUzACX1_32-FxT9NKpr9U_2IfZCgWWbjNQ/viewform?embedded=true" width="100%" height="1250" frameborder="0" marginheight="0" marginwidth="0" loading="lazy" title="Asis Advisory Nonprofit AI Sprint Intake Form">Loading intake form…</iframe>
+      <p class="gf-alt">Prefer to open the form in a new tab? <a href="https://docs.google.com/forms/d/e/1FAIpQLSe8uepNLFtFNMGfzUzACX1_32-FxT9NKpr9U_2IfZCgWWbjNQ/viewform" target="_blank" rel="noopener noreferrer">Open the intake form in Google Forms →</a></p>
     </div>
   </div>
 </section>
@@ -618,34 +564,6 @@ window.addEventListener('scroll',()=>nav.classList.toggle('sc',window.scrollY>50
 window.addEventListener('load',()=>{
   const h=document.getElementById('hu');
   if(h)setTimeout(()=>h.classList.add('on'),350);
-});
-// Intake submission: same pattern as the homepage contact form (opens a pre-filled
-// email to asisadvisory@). To switch to Formspree/Web3Forms later, set the <form> action and
-// replace the mailto redirect below with a fetch() POST.
-document.getElementById('npForm').addEventListener('submit',function(ev){
-  ev.preventDefault();
-  const f=ev.target, err=document.getElementById('npErr');
-  const v=id=>document.getElementById(id).value.trim();
-  const r=n=>{const el=f.querySelector('input[name="'+n+'"]:checked');return el?el.value:'';};
-  const missing=[];
-  if(!v('org'))missing.push('organization name');
-  if(!v('mission'))missing.push('mission focus');
-  if(!v('name'))missing.push('your name');
-  if(!v('email')||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email')))missing.push('a valid work email');
-  if(!r('bottleneck'))missing.push('top bottleneck');
-  if(missing.length){err.textContent='Please add '+missing.join(', ')+'.';err.style.display='block';return;}
-  if(f._gotcha.value){return;}
-  err.style.display='none';
-  const sub=encodeURIComponent('Nonprofit AI Sprint intake — '+v('org'));
-  const bod=encodeURIComponent(
-    'Organization: '+v('org')+'\nMission focus: '+v('mission')+'\nTeam size: '+v('size')+
-    '\nName: '+v('name')+'\nRole: '+v('role')+'\nEmail: '+v('email')+
-    '\nTop bottleneck: '+r('bottleneck')+'\nCore tools: '+v('tools')+
-    '\nPoint person (~2 hrs/week): '+r('point_person')+'\nCase study: '+r('case_study')+
-    '\n\nNote:\n'+v('note'));
-  window.location.href='mailto:asisadvisory@asisadvisory.com?subject='+sub+'&body='+bod;
-  f.style.display='none';
-  document.getElementById('npSuc').style.display='block';
 });
 </script>
 </body>
